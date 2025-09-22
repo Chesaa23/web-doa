@@ -1,0 +1,19 @@
+// src/App.js
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import HomePage from './Pages/HomePage';
+import DetailPage from './Pages/DetailPage';
+
+function App() {
+  return (
+    <Router>
+      <div className="min-h-screen bg-gray-50">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/doa/:id" element={<DetailPage />} />
+        </Routes>
+      </div>
+    </Router>
+  );
+}
+
+export default App;
